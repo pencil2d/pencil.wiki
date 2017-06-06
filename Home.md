@@ -10,6 +10,8 @@ Welcome! This wiki is for Pencil2D **development**, if you're just looking for h
 
 * [[Task list]]
 * [[Roadmap]]
+* [Feature Requests][3]
 
 [1]: http://www.pencil2d.org/wiki/user-manual/ "Pencil2D User Manual"
 [2]: http://pencil2d.org/?post_type=forum "Pencil2D User Forum"
+[3]: https://docs.google.com/document/d/1NmbAh1TQYDwoEgyrIy215fl_iCvBK651PIJno9KAijo "Google drive document of feature requests not on github yet"
