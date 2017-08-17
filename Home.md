@@ -4,8 +4,8 @@ Welcome! This wiki is for Pencil2D **developers**, if you're just looking for he
 
 ## Getting Started
 
-* [Compile Pencil2d (Mac)](../../blob/master/docs/build_mac.md)
-* [Compile Pencil2d (Linux)](../../blob/master/docs/build_linux.md)
+* [Building Pencil2d for Mac)](../../blob/master/docs/build_mac.md)
+* [Building Pencil2d for Linux](../../blob/master/docs/build_linux.md)
 
 ## Development
 
