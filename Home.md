@@ -1,14 +1,15 @@
 # Pencil2D development wiki
 
-Welcome! This wiki is for Pencil2D **development**, if you're just looking for help *using* Pencil2D, please visit [Pencil2D User Forum][2]
+Welcome! This wiki is for Pencil2D **developers**, if you're just looking for help *using* Pencil2D, please visit [Pencil2D User Forum][2]
 
 ## Getting Started
 
-* [[Build Pencil2D|Build]] 
+* [Compile Pencil2d (Mac)](../../blob/master/docs/build_mac.md)
+* [Compile Pencil2d (Linux)](../../blob/master/docs/build_linux.md)
 
 ## Development
 
-* [[Task list]]
+* [Current development status](../../projects/1)
 * [[Roadmap]]
 * [Feature Requests][3]
 
