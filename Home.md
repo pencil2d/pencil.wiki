@@ -1,6 +1,6 @@
 # Pencil2D development wiki
 
-Welcome! This wiki is for Pencil2D **developers**, if you're just looking for help *using* Pencil2D, please visit [Pencil2D User Forum][2]
+Welcome! This wiki is for Pencil2D **developers**, if you're just looking for help *using* Pencil2D, please visit [Pencil2D User Forum][2] or our [FAQ][5]
 
 ## Getting Started
 
@@ -18,3 +18,4 @@ Welcome! This wiki is for Pencil2D **developers**, if you're just looking for he
 [2]: http://pencil2d.org/?post_type=forum "Pencil2D User Forum"
 [3]: https://docs.google.com/document/d/1NmbAh1TQYDwoEgyrIy215fl_iCvBK651PIJno9KAijo "Google drive document of feature requests not on github yet"
 [4]: https://pencil2d.github.io/pencil-docs/docs/
+[5]: https://pencil2d.github.io/doc/faq/
