@@ -9,8 +9,8 @@ Welcome! This wiki is for Pencil2D **developers**, if you're just looking for he
 
 ## Development
 
-* [Current Development Status](../../projects/1)
-* [[Roadmap]]
+* [Current Development Status](https://github.com/pencil2d/pencil/projects/1)
+* [Roadmap](https://github.com/pencil2d/pencil/issues/540)
 * [Feature Requests][3]
 * [Class Reference][4]
 
