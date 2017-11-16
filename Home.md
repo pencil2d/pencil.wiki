@@ -2,7 +2,11 @@
 
 Welcome! This wiki is for Pencil2D **developers**, if you're just looking for help *using* Pencil2D, please visit [Pencil2D User Forum][2] or [FAQ][5].
 
+You have to use C++ and Qt to work on Pencil2D. If you have any difficulties getting involved or finding answers to your questions, please bring those questions to the [discord chat room][6] so that we can help you.
+
 ## Getting Started
+
+Get started quickly with this documentation and start building and fixing bugs in just a few steps.
 
 * [How to compile Pencil2D on Mac OS X](https://github.com/pencil2d/pencil/blob/master/docs/build_mac.md)
 * [How to compile Pencil2D on Linux](https://github.com/pencil2d/pencil/blob/master/docs/build_linux.md)
@@ -11,12 +15,14 @@ Welcome! This wiki is for Pencil2D **developers**, if you're just looking for he
 ## Development
 
 * [Current Development Status](https://github.com/pencil2d/pencil/projects/1)
+* [Issue List](https://github.com/pencil2d/pencil/issues/)
 * [Roadmap](https://github.com/pencil2d/pencil/issues/540)
 * [Feature Requests][3]
-* [Class Reference][4]
+* [Class References][4] generated automatically by Doxygen.
 
 [1]: http://www.pencil2d.org/wiki/user-manual/ "Pencil2D User Manual"
 [2]: http://pencil2d.org/?post_type=forum "Pencil2D User Forum"
 [3]: https://docs.google.com/document/d/1NmbAh1TQYDwoEgyrIy215fl_iCvBK651PIJno9KAijo "Google drive document of feature requests not on github yet"
 [4]: https://pencil2d.github.io/pencil-docs/docs/
 [5]: https://pencil2d.github.io/doc/faq/
+[6]: https://discord.gg/8FxdV2g "Discord Pencil2D"
