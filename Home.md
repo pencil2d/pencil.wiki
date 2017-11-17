@@ -17,9 +17,8 @@ Get started with this documentation and start building and fixing bugs in just a
 * [Current Development Status](https://github.com/pencil2d/pencil/projects/1): see what developers are doing at the moment.
 * [Issue List](https://github.com/pencil2d/pencil/issues/): a pending list of bugs, information and to-do tasks.
 * [Roadmap](https://github.com/pencil2d/pencil/issues/540)
-* [Feature Requests][3]
 * [Class References][4]: generated automatically by Doxygen.
-* Developers Online Chatting Room: [IRC][7]/[Discord][6]
+* Developers' online chatting room: [IRC][7]/[Discord][6]
 
 [1]: http://www.pencil2d.org/wiki/user-manual/ "Pencil2D User Manual"
 [2]: http://pencil2d.org/?post_type=forum "Pencil2D User Forum"
