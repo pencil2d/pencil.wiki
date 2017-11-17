@@ -6,7 +6,7 @@ You have to use C++ and Qt to work on Pencil2D. If you have any difficulties get
 
 ## Getting Started
 
-Get started quickly with this documentation and start building and fixing bugs in just a few steps.
+Get started with this documentation and start building and fixing bugs in just a few steps.
 
 * [How to compile Pencil2D on Mac OS X](https://github.com/pencil2d/pencil/blob/master/docs/build_mac.md)
 * [How to compile Pencil2D on Linux](https://github.com/pencil2d/pencil/blob/master/docs/build_linux.md)
@@ -14,11 +14,11 @@ Get started quickly with this documentation and start building and fixing bugs i
 
 ## Development
 
-* [Current Development Status](https://github.com/pencil2d/pencil/projects/1)
-* [Issue List](https://github.com/pencil2d/pencil/issues/)
+* [Current Development Status](https://github.com/pencil2d/pencil/projects/1): see what devlopers are doing at the moment.
+* [Issue List](https://github.com/pencil2d/pencil/issues/): a pending list of bugs, information and to-do tasks.
 * [Roadmap](https://github.com/pencil2d/pencil/issues/540)
 * [Feature Requests][3]
-* [Class References][4] generated automatically by Doxygen.
+* [Class References][4]: generated automatically by Doxygen.
 
 [1]: http://www.pencil2d.org/wiki/user-manual/ "Pencil2D User Manual"
 [2]: http://pencil2d.org/?post_type=forum "Pencil2D User Forum"
