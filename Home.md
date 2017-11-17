@@ -10,7 +10,7 @@ Get started quickly with this documentation and start building and fixing bugs i
 
 * [How to compile Pencil2D on Mac OS X](https://github.com/pencil2d/pencil/blob/master/docs/build_mac.md)
 * [How to compile Pencil2D on Linux](https://github.com/pencil2d/pencil/blob/master/docs/build_linux.md)
-* [How to compile Pencil2D on Windows](https://github.com/pencil2d/pencil/blob/master/docs/build_linux.md)
+* [How to compile Pencil2D on Windows](https://github.com/pencil2d/pencil/blob/master/docs/build_win.md)
 
 ## Development
 
