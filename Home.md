@@ -24,6 +24,6 @@ Get started with this documentation and start building and fixing bugs in just a
 [2]: http://pencil2d.org/?post_type=forum "Pencil2D User Forum"
 [3]: https://docs.google.com/document/d/1NmbAh1TQYDwoEgyrIy215fl_iCvBK651PIJno9KAijo "Google drive document of feature requests not on GitHub yet"
 [4]: https://pencil2d.github.io/pencil-docs/docs/
-[5]: https://pencil2d.github.io/doc/faq.md
+[5]: https://pencil2d.github.io/doc/faq.html
 [6]: https://discord.gg/8FxdV2g "Discord Pencil2D"
 [7]:http://webchat.freenode.net/?channels=#pencil2d "IRC Pencil2D"
