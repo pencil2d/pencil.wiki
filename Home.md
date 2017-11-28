@@ -1,4 +1,4 @@
-# Pencil2D development wiki
+# Pencil2D developer wiki
 
 Welcome! This wiki is for Pencil2D **developers**, if you're just looking for help *using* Pencil2D, please visit [Pencil2D User Forum][2] or [FAQ][5].
 
