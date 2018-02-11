@@ -18,6 +18,9 @@ Let's start from the `app/main.cpp`, it is the entry point of Pencil2D (and most
 
 ### Object
 
+### Editor
+
+### ScribbleArea
 
 
 
