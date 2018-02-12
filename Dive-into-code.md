@@ -16,7 +16,7 @@ At the time of writing, there are nearly 200 source files in the Pencil2D reposi
 
 Let's start from the `app/main.cpp`, it is the entry point of Pencil2D (and most of other C++ programs as well). There are a lot of command line parameter handling code, just ignore them at the moment. What you need to know is it creates the MainWindow2 at line 215 `MainWindow2 mainWindow;`
 
-The MainWindow2, as the name said, is the main window of Pencil2D. The whole application starts here. And you can see the Pencil2D's initialization process in `MainWindow2`'s constructor. It introduces some most important classes of Pencil2D, `Object`, `Editor`, `ScribbleArea`.
+The MainWindow2, as the name said, is the main window of Pencil2D. The whole application starts here. Go to `MainWindow2`'s constructor, you will see the Pencil2D's initialization process. It introduces some most important classes of Pencil2D, `Object`, `Editor`, and `ScribbleArea`.
 
 ### Object
 
