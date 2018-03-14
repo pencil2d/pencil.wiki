@@ -8,7 +8,7 @@ The whole project is organized into 3 sub-projects:
  - `core_lib`: the engine of Pencil2D, mostly about animation, drawing things and tool manipulations.
  - `tests`: a collection of unit tests.
 
-You will be able to see these 3 sub-projects in QtCreator when you open the Pencil2D project, and you will find the identical folder names in the repository.
+You will see these 3 sub-projects in QtCreator when you open the Pencil2D project, and you can find identical folder names in the repository.
 
 # Where to start with?
 
