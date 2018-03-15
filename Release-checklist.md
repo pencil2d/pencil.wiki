@@ -1,6 +1,6 @@
 ### Release checklist and notes
 
-**Avoid last minute feature additions**
+#### Avoid last minute feature additions
 
 Only bug fixes and testing should be done prior to a release. However, should it happen that a feature is introduced right before a scheduled release, postpone the release and make sure everything works as expected!
 
