@@ -1,19 +1,36 @@
 ### Release checklist and notes
 
-#### Avoid last minute feature additions
+**Avoid last minute feature additions**
+
 Only bug fixes and testing should be done prior to a release. However, should it happen that a feature is introduced right before a scheduled release, postpone the release and make sure everything works as expected!
 
 
-Source code:
+#### Source code
 - [ ] Bump version number
 - [ ] Prepare release notes for CHANGELOG
 - [ ] Disable debug information
 - [ ] Make sure all unit tests are working and are OK
-- [ ] Test all features known to work and make sure they behave the same.
+- [ ] Test all features known to work and make sure they behave the same
 - [ ] Update contributor list
 - [ ] Make sure 0 issues in milestone
-- [ ] Push to release.
+- [ ] Add release tag to the correct commit
+- [ ] Push to release branch
 
-Website and social media:
-- [ ] Make announcement with release notes
-- [ ] Update download page
+#### Deployment
+- [ ] Build and upload 32-bit Linux AppImage
+- [ ] Update download links:
+  - [ ] [Pencil2d.org](https://www.pencil2d.org/download/)
+  - [ ] [Github README](https://github.com/pencil2d/pencil)
+- [ ] Update packages
+  - [ ] AUR (Arch Linux)
+  - [ ] Homebrew cask (macOS)
+  - [ ] Apt (Debian/Ubuntu)
+
+#### Social media
+Make announcement with release notes (or a link to the release notes) on the following platforms:
+- [ ] [Pencil2d.org News](https://www.pencil2d.org/news.html)
+- [ ] [Facebook](https://www.facebook.com/groups/709024775972087/)
+- [ ] [Discord](https://discord.gg/8FxdV2g)
+- [ ] [Google+](https://plus.google.com/communities/101311036131376070915)
+- [ ] [Tumblr](https://www.tumblr.com/tagged/pencil2d)
+- [ ] [Youtube?](https://www.youtube.com/channel/UCexMjl4rq8OyzAc7C03uKCQ)
