@@ -1,6 +1,6 @@
 # Building Pencil2D on Linux
 
-These are instructions for building Pencil2D on Linux. If you are using Windows go [here](build_win.md), and macOS go [here](build_mac.md). This guide is primarily targeted towards developers. If you just want to use the latest version you can just download one of our [nightly builds](https://www.pencil2d.org/download/#nightlybuild).
+These are instructions for building Pencil2D on Linux. If you are using Windows go [here](build_win), and macOS go [here](build_mac). This guide is primarily targeted towards developers. If you just want to use the latest version you can just download one of our [nightly builds](https://www.pencil2d.org/download/#nightlybuild).
 
 This tutorial was made with Ubuntu Xenial Xerus (16.04) and Arch Linux in mind, however you should be able to adapt this guide to other versions or distributions if necessary.
 
@@ -107,4 +107,4 @@ You can then open Pencil2D by running this from the source directory:
 
 ## Next steps
 
-Now that you can build Pencil2D, the next step is to learn about [navigating the source code](docs/dive-into-code.md).
+Now that you can build Pencil2D, the next step is to learn about [navigating the source code](dive-into-code).
