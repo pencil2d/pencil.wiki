@@ -1,4 +1,4 @@
-These are instructions for building Pencil2D on a Windows PC. If you are using Mac go [here](build_mac), and Linux please go [here](build_linux).
+These are instructions for building Pencil2D on a Windows PC.
 
 This guide is primarily targeted towards developers. If you just want to use the latest version, download it from our [nightly builds](https://www.pencil2d.org/download/#nightlybuild). This tutorial was made with Windows 10 in mind, however this will work with Windows 7 and up.
 
