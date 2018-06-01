@@ -22,13 +22,14 @@ Pencil2D is built upon Qt, you have to install it before you can compile the pro
 
 - Download the **Qt Online Installer for Windows** from [Qt Downloads](https://www.qt.io/download-open-source/)
 - Open up the installer, you can skip the step of creating Qt account, it's not necessary.
-- In the next step, choose the Qt version and your C++ compiler.
-  - If you have no idea what to do, please select latest `Qt 5.9.x -> MinGW 5.x` and `Tools -> MinGW 5.x`.
+- In the next step, choose the Qt version which matches your C++ compiler.
+  - For example, you can select `msvc2017 64bit` if you have Visual C++ 2017 installed.
+  - If you have no idea what to do, selecting the latest `Qt 5.9.x -> MinGW 5.x` and `Tools -> MinGW 5.x`.
 - Agree to the license and start the installation. It will take a long time to download all of the files, so be patient. When the installation is complete, press `Done` and it will launch Qt Creator for you.
 
 ## Get Source Code
 
-- You can simply download the source code archive [here](https://github.com/pencil2d/pencil/archive/master.zip).
+- Simply download the source code archive [here](https://github.com/pencil2d/pencil/archive/master.zip).
 - Or get the source via [Git](https://github.com/pencil2d/pencil.git) if you plan to contribute to the Pencil2D project.
 
 ## Building the application
@@ -43,16 +44,17 @@ Now it's time to build the application.
 - Now all you have to do to is click the plain **green arrow** in the bottom left corner or press `Ctrl+r`. A small progress bar will show up on the bottom right and console output will appear in the bottom section.
 - If everything goes well then the Pencil2D application that you build will open up automatically and you're done!
 
-If any error occurred, the issues tab will open up at the bottom and display error messages. Please search the [Pencil2D Issue tracker](https://github.com/pencil2d/pencil/issues) or create an issue If you can't find anything. Be sure to include as much detail as you can in your report!
+If any error occurred, the issues tab will open up at the bottom and display error messages. Please search the [Pencil2D Issue tracker](https://github.com/pencil2d/pencil/issues) or create an issue if you can't find anything. Be sure to include as much detail as you can in your report!
 
 ### With Visual Studio
 
-Yes, you can compile Pencil2D with Visual Studio if you like. 
+Yes, you can compile Pencil2D with Visual Studio if you like.
 
-- Firstly, have Visual Studio 2015 or later versions installed.
-- Next, install the Qt SDK which matches your VS version (e.g. Qt 5.6 msvc2015 64bit if you use VS2015).
+- First, have Visual Studio 2015 or later versions installed.
+- Next, install the Qt SDK which matches your VS version (e.g. Qt 5.9 msvc2017 64bit if you use VS2017).
 - Download and install the [Qt Visual Studio Add-in](http://doc.qt.io/archives/vs-addin/index.html).
-- Open Visual Studio, from the Menu bar -> Qt VS Tools -> Open Qt Project File (.pro), navigate to the Pencil2D source folder and select `pencil2d.pro`.
+- Open Visual Studio, from the Menu bar -> **Qt VS Tools** -> **Open Qt Project File (.pro)**, navigate to the Pencil2D source folder and select `pencil2d.pro`.
+- Build & run the project.
 
 ## Next steps
 
