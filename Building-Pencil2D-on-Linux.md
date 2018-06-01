@@ -1,12 +1,12 @@
-# Building Pencil2D on Linux
+These are instructions for building Pencil2D on Linux.
 
-These are instructions for building Pencil2D on Linux. If you are using Windows go [here](build_win), and macOS go [here](build_mac). This guide is primarily targeted towards developers. If you just want to use the latest version you can just download one of our [nightly builds](https://www.pencil2d.org/download/#nightlybuild).
+This guide is primarily targeted towards developers. If you just want to use the latest version you can just download one of our [nightly builds](https://www.pencil2d.org/download/#nightlybuild).
 
-This tutorial was made with Ubuntu Xenial Xerus (16.04) and Arch Linux in mind, however you should be able to adapt this guide to other versions or distributions if necessary.
+This tutorial was made with Ubuntu 16.04 and Arch Linux in mind, however you should be able to adapt this guide to other versions or distributions if necessary.
 
 ## Installing Dependencies
 
-There are a few things that must be installed in order to build Pencil2D. In this section we will go over the installation of each of these components in detail. For Ubuntu we describe both graphical and command-line methods of installation, choose whichever one you feel more comfortable with (and if you don't know the difference, choose graphical). For Arch Linux we describe only the command-line method since that is what most Arch users are used to.
+There are a few things that must be installed in order to build Pencil2D. In this section, we will go over the installation of each of these components in detail. For Ubuntu we describe both graphical and command-line methods of installation, choose whichever one you feel more comfortable with (and if you don't know the difference, choose graphical). For Arch Linux we describe only the command-line method since that is what most Arch users are used to.
 
 ### Qt
 
@@ -18,9 +18,9 @@ Pencil2D relies on the Qt application framework so you must install it before yo
 
 - Go to the [Qt Downloads](https://www.qt.io/download-open-source/) and download the *Qt Online Installer for Linux*.
 - Executing this file will start the Qt installer application. If you can't open it right away, you may have to right click on it and go to *Properties*, then in the *Permissions* tab select *Allow executing file as program* and then try opening it again.
-- Click Next. It will give you the option to log in with your Qt developer account. You can skip this if you don't have an account and do not want to register.
-- Next specify a location for Qt, put it somewhere you can find it in case you ever need to navigate to the Qt files manually.
-- Next you can select the components you wish to install. At the very least you should have Desktop GCC selected under the latest Qt version. Also make sure Qt Creator under the Tools section is being installed (at the time of writing there is no option to uncheck this, but it's worth double checking!)
+- Click Next. You can skip the step of creating Qt account if you don't want to. It's not necessary.
+- Next, specify a location for Qt, put it somewhere you can find it in case you ever need to navigate to the Qt files manually.
+- Next, you can select the components you wish to install. At the very least you should have Desktop GCC selected under the latest Qt version. Also make sure Qt Creator under the Tools section is being installed (at the time of writing there is no option to uncheck this, but it's worth double checking!)
 - Agree to the license and begin the installation. It will take a long time to download all of the files, so be patient. When the installation is complete, press Done and it will launch Qt Creator for you.
 
 ##### Command-line method
