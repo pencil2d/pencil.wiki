@@ -24,7 +24,7 @@ MainWindow holds all the subpanels. Please see the following image for the names
 
 ![Imgur](https://i.imgur.com/ck4aIpA.png)
 
-MainWindow handles menu actions. If you want to know what Pencil2D does when a user clicks **New Bitmap Layer** from **Layer** menu, you can find the answer in `MainWindow2::createMenus()`.
+MainWindow handles menu actions. For example, if you want to know what Pencil2D does when a user clicks **New Bitmap Layer** from **Layer** menu, you can find the answer in `MainWindow2::createMenus()`.
 
 MainWindow handles file save/load as well. Take a look at those functions for further details
 - `MainWindow2::newDocument()`
@@ -32,9 +32,11 @@ MainWindow handles file save/load as well. Take a look at those functions for fu
 - `MainWindow2::saveDocument()`
 - `MainWindow2::saveAsNewDocument()`
 
-## Object
-
 ## Editor
+
+One of the most important member object in Pencil2D.
+
+## Object
 
 ## ScribbleArea
 
