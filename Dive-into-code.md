@@ -20,7 +20,13 @@ The **MainWindow2**, as the name said, is the main window of Pencil2D. The whole
 
 ## MainWindow
 
+MainWindow holds all the subpanels. Please see the following image for the names of every subpanel and their corresponding C++ class name. And you can find the process of creating subpanels in `MainWindow2::createDockWidgets()`.
+
 ![Imgur](https://i.imgur.com/ck4aIpA.png)
+
+MainWindow handles menu actions. If you want to know what Pencil2D does when a user clicks `New Bitmap Layer` from the `Layer` menu, you can find the answer in `MainWindow2::createMenus()`.
+
+MainWindow handles file save/load as well. Take a look at those functions `MainWindow2::newDocument()`, `MainWindow2::openDocument()`, `MainWindow2::saveDocument()`, and `MainWindow2::saveAsNewDocument()` for further details.
 
 ## Object
 
