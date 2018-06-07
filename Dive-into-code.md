@@ -20,6 +20,8 @@ The **MainWindow2**, as the name said, is the main window of Pencil2D. The whole
 
 ## MainWindow
 
+[Imgur](https://i.imgur.com/ck4aIpA.png)
+
 ## Object
 
 ## Editor
