@@ -25,6 +25,7 @@ Only bug fixes and testing should be done prior to a release. However, should it
   - [ ] AUR (Arch Linux)
   - [ ] Homebrew cask (macOS)
   - [ ] Apt (Debian/Ubuntu)
+  - [ ] Flatpak ([link](https://github.com/pencil2d/pencil/issues/1036))
 
 #### Social media
 Make announcement with release notes (or a link to the release notes) on the following platforms:
