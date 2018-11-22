@@ -22,12 +22,12 @@ Only bug fixes and testing should be done prior to a release. However, should it
   - [ ] [Pencil2d.org](https://www.pencil2d.org/download/)
   - [ ] [Github README](https://github.com/pencil2d/pencil)
 - [ ] Update packages
-  - [ ] AUR (Arch Linux)
-  - [ ] Homebrew Cask (macOS)
-  - [ ] Apt (Debian/Ubuntu)
-  - [ ] Flatpak ([link](https://github.com/pencil2d/pencil/issues/1036))
-  - [ ] RPM (Fedora)
-  - [ ] FreeBSD
+  - [ ] AUR (Arch Linux) @J5lx
+  - [ ] Homebrew Cask (macOS) @scribblemaniac
+  - [ ] Apt (Debian/Ubuntu) @mapreri
+  - [ ] Flatpak ([link](https://github.com/pencil2d/pencil/issues/1036)) @eszlari
+  - [ ] RPM (Fedora) @blackfile
+  - [ ] FreeBSD @yurivict
 
 #### Social media
 Make announcement with release notes (or a link to the release notes) on the following platforms:
