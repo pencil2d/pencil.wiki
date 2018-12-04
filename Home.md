@@ -16,8 +16,7 @@ Building Pencil2D from the source code in a few steps.
 
 * Developers' online chatting room: [IRC][7]/[Discord][6]
 * [Developer forum][8]
-* [Current Development Status](https://github.com/pencil2d/pencil/projects/1): see what developers are doing at the moment.
-* [Issue List](https://github.com/pencil2d/pencil/issues/): a list of bugs, information and to-do tasks.
+* [Issue Tracker](https://github.com/pencil2d/pencil/issues/): All the bugs and to-do tasks.
 * [Roadmap](https://github.com/pencil2d/pencil/issues/540): a full list of all pending features.
 * [Class References][4]: generated automatically by Doxygen.
 
