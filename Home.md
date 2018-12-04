@@ -8,7 +8,7 @@ You have to use C++ and Qt to work on Pencil2D. If you have any difficulties get
 
 Building Pencil2D from the source code in a few steps.
 
-* [How to compile Pencil2D on Mac OS X](https://github.com/pencil2d/pencil/wiki/Building-Pencil2D-on-macOS)
+* [How to compile Pencil2D on macOS](https://github.com/pencil2d/pencil/wiki/Building-Pencil2D-on-macOS)
 * [How to compile Pencil2D on Linux](https://github.com/pencil2d/pencil/wiki/Building-Pencil2D-on-Linux)
 * [How to compile Pencil2D on Windows](https://github.com/pencil2d/pencil/wiki/Building-Pencil2D-on-Windows)
 
