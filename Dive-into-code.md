@@ -24,15 +24,23 @@ Let's start with the `app/main.cpp`, the entry point of Pencil2D (and most of ot
 
 MainWindow itself doesn't do much work, but it holds all the subpanels and menus. It's great to start tracing code by picking a menu action, for example, Open a Project.
 
-Please see the following image for the names of every subpanel and their corresponding C++ class name. And you can find the process of creating subpanels in `MainWindow2::createDockWidgets()`.
+If you go to `MainWindow2::createMenus()`, you will see all the menu actions connecting here. 
+```cpp
+connect(ui->actionOpen, &QAction::triggered, this, &MainWindow2::openDocument);
+```
+The line of code above tells you that `MainWindow2::openDocument()` will be called when a user clicks "Open" from the File menu. From the function you get a good start point to find out what pencil2d does for opening a file.
+
+MainWindow holds all the subpanels as well. Please find the process of creating subpanels in `MainWindow2::createDockWidgets()`. All the subpanel should have a straight forward C++ class name like `Timeline` and `ToolBox`. Simply go to the corresponding cpp file for further details.
 
 ![Imgur](https://i.imgur.com/ck4aIpA.png)
 
-MainWindow handles menu actions. For example, if you want to know what Pencil2D does when a user clicks **New Bitmap Layer** from **Layer** menu, you can find the answer in `MainWindow2::createMenus()`.
+## Object
+
+**Object** is where your animation assets are stored in. Go to `object.h`, you will find that the `Object` structure holds a list of Layers (`QList<Layer*> mLayers;`). And a layer holds multiple KeyFrames. Opening a project is the process of converting a pclx file into a `Object` structure. Similarly, saving a project is a process of converting the Object structure back into a pclx file.
+
+Currently, there are 4 types of Layer: Bitmpa, Vector, Sound and Camera layer. Also 4 types of KeyFrames: BitmapImage, VectorImage, Soundclip and Camera. When a user add a new bitmap key, it literally creates a BitmapImage, and then insert it into a Bitmap Layer.
 
 ## Editor
-
-## Object
 
 ## ScribbleArea
 
