@@ -4,7 +4,7 @@ This is an overview of Pencil2D code base.
 
 The pencil2d project is organized into 3 sub-projects:
 
- - `app`: holding everything related to GUI, e.g, tool panel, color wheel and Timeline etc.
+ - `app`: holding everything related to GUI, e.g, tool panel, colour wheel and Timeline etc.
  - `core_lib`: the engine of Pencil2D, mostly about animation, drawing and tool manipulations.
  - `tests`: a collection of unit tests.
 
@@ -16,21 +16,33 @@ At the time of writing, there are nearly 200 source files in the Pencil2D reposi
 
 ## The entry point
 
-Let's start with the `app/main.cpp`, the entry point of Pencil2D (and most of other C++ programs as well). Ignore most of the command-line handling code at the moment and find the line `MainWindow2 mainWindow;` (it's at line 220 at the time of writing).
-
-**MainWindow2**, as the name said, is the main window of Pencil2D. The whole application starts here. Go to the constructor of MainWindow2 in `mainwindow2.cpp`, you will find the Pencil2D's initialization process there. In the constructor, it creates an `Object` (it's an animation project actually), `Editor` (the central part of the animation engine), `ScribbleArea` (where you draw things) and all dock panels one by one.
+Let's start with the `app/main.cpp`, the entry point of Pencil2D (and most of the other C++ programs as well). Ignore most of the command-line handling code at the moment and find the line `MainWindow2 mainWindow;` (it's at line 220 at the time of writing). The whole application starts here.
 
 ## MainWindow
 
-MainWindow itself doesn't do much work, but it holds all the subpanels and menus. It's great to start tracing code by picking a menu action, for example, Open a Project.
+**MainWindow2**, as the name said, is the window you will see when launching Pencil2D. Go to MainWindow2's constructor in `mainwindow2.cpp`, you will find the initialization process of Pencil2D there. In the constructor, it creates an `Object` (it's an animation project actually), `Editor` (the central part of the animation engine), `ScribbleArea` (where you draw things) and all subpanels including tools, colour wheel, timeline and so on.
 
-If you go to `MainWindow2::createMenus()`, you will see all the menu actions connecting here. 
+MainWindow itself doesn't do much work, but it is important to know that it connects all the subpanels, menus and components together.
+
+### Menus
+
+Usually, it's good to start with a menu action, for example: Open a Project.
+
+Firstly, go to `MainWindow2::createMenus()`, where all the menu actions are connected. And find the following line.
 ```cpp
 connect(ui->actionOpen, &QAction::triggered, this, &MainWindow2::openDocument);
 ```
-The line of code above tells you that `MainWindow2::openDocument()` will be called when a user clicks "Open" from the File menu. From the function you get a good start point to find out what pencil2d does for opening a file.
+This line of code tells you one thing: when a user hits the **Open** from File menu, it will call  `MainWindow2::openDocument()`. 
 
-MainWindow holds all the subpanels as well. Please find the process of creating subpanels in `MainWindow2::createDockWidgets()`. All the subpanel should have a straight forward C++ class name like `Timeline` and `ToolBox`. Simply go to the corresponding cpp file for further details.
+So you will be able to find out what actually happens when opening a file by checking the function `MainWindow2::openDocument()` (Tips: jump to the funcion by clicking the function name while holding Ctrl in QtCreator).
+
+Similarly, you can check all other menu actions.
+
+Reference: [Qt signal/slot](http://doc.qt.io/qt-5/signalsandslots.html)
+
+### Subpanels
+
+MainWindow holds all the subpanels as well. `MainWindow2::createDockWidgets()` is the place of creating and initialising subpanels. All the subpanels should have a straight forward C++ class name like `Timeline` or `ToolBox`. Simply go to the corresponding cpp file for further details.
 
 ![Imgur](https://i.imgur.com/ck4aIpA.png)
 
