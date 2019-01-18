@@ -26,19 +26,19 @@ MainWindow itself doesn't do much work, but it is important to know that it conn
 
 ### Menus
 
-Usually, it's good to start with a menu action, for example: Open a Project.
+Usually, it's good to start understanding the code with a menu action, for example: Open a Project.
 
 Firstly, go to `MainWindow2::createMenus()`, where all the menu actions are connected. And find the following line.
 ```cpp
 connect(ui->actionOpen, &QAction::triggered, this, &MainWindow2::openDocument);
 ```
-This line of code tells you one thing: when a user hits the **Open** from File menu, it will call  `MainWindow2::openDocument()`. 
+This line of code tells you one thing: when a user hits **Open** from the File menu, it will call  `MainWindow2::openDocument()`. 
 
-So you will be able to find out what actually happens when opening a file by checking the function `MainWindow2::openDocument()` (Tips: jump to the funcion by clicking the function name while holding Ctrl in QtCreator).
+Reference: [Qt signal & slot](http://doc.qt.io/qt-5/signalsandslots.html)
+
+So you will be able to find out what actually happens when opening a file by checking the function `MainWindow2::openDocument()`. (Tip: jump to the function by Ctrl + clicking the function name in QtCreator)
 
 Similarly, you can check all other menu actions.
-
-Reference: [Qt signal/slot](http://doc.qt.io/qt-5/signalsandslots.html)
 
 ### Subpanels
 
@@ -50,7 +50,7 @@ MainWindow holds all the subpanels as well. `MainWindow2::createDockWidgets()` i
 
 **Object** is where your animation assets are stored in. Go to `object.h`, you will find that the `Object` structure holds a list of Layers (`QList<Layer*> mLayers;`). And a layer holds multiple KeyFrames. Opening a project is the process of converting a pclx file into a `Object` structure. Similarly, saving a project is a process of converting the Object structure back into a pclx file.
 
-Currently, there are 4 types of Layer: Bitmpa, Vector, Sound and Camera layer. Also 4 types of KeyFrames: BitmapImage, VectorImage, Soundclip and Camera. When a user add a new bitmap key, it literally creates a BitmapImage, and then insert it into a Bitmap Layer.
+Currently, there are 4 types of Layer: Bitmap, Vector, Sound and Camera layer. Also 4 types of KeyFrames: BitmapImage, VectorImage, Soundclip and Camera. When a user adds a new bitmap key, it literally creates a BitmapImage, and then insert it into a Bitmap Layer.
 
 ## Editor
 
