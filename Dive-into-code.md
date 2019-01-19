@@ -53,12 +53,31 @@ MainWindow holds all the subpanels as well. `MainWindow2::createDockWidgets()` i
 Currently, there are 4 types of Layer: Bitmap, Vector, Sound and Camera layer. Also 4 types of KeyFrames: BitmapImage, VectorImage, Soundclip and Camera. When a user adds a new bitmap key, it literally creates a BitmapImage, and then insert it into a Bitmap Layer.
 
 ## Editor
+The class that keeps the bridge between the UI/Widget related code and the core engine, as well as where all managers are handled.
+
+As of writing this the editor holds a property for
++ ColorManager
++ ToolManager
++ LayerManager
++ PlaybackManager
++ Viewmanager
++ PreferenceManager
++ SoundManager
 
 ## ScribbleArea
+The ScribbleArea is currently a collection point where preparations are made before content is being applied to the canvas. All widgets that interacts with the canvas in one with or another, goes through this class.
 
+Some things that are handled here:
+- Event management (ie. mouse and tablet events)
+- Selection related modifications and transformations
+- Canvas cursor drawing
+- Bitmap buffer painting
+- Stroke dab making ie. all "drawFoo related methods"
 
+## Timeline
+This class is only interesting if you wish to make changes to the top row, ie. the buttons or anything related to the widget itself. This class is not where you make modifications to the cells.
+![image](https://user-images.githubusercontent.com/1045397/51429110-a336b400-1c0b-11e9-9bcc-ad33d0ff2689.png)
 
-
-
-
+Assuming you wanted to improve the cell UI/UX experience, then TimelineCells is much more interesting, since this is where all of that (see below) is drawn
+![image](https://user-images.githubusercontent.com/1045397/51429139-e7c24f80-1c0b-11e9-9b18-39495ef2afea.png)
 
