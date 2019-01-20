@@ -52,6 +52,17 @@ MainWindow holds all the subpanels as well. `MainWindow2::createDockWidgets()` i
 
 Currently, there are 4 types of Layer: Bitmap, Vector, Sound and Camera layer. Also 4 types of KeyFrames: BitmapImage, VectorImage, Soundclip and Camera. When a user adds a new bitmap key, it literally creates a BitmapImage, and then insert it into a Bitmap Layer.
 
+## ActionCommands
+Every method in action commands is bound to an action in the menu/top bar. Use this method to trigger a behaviour or widget. As long the behaviour is directly bound to the action, it should be implemented here.
+Example1: You implement a new widget, you bind the action to ActionCommands::foo()
+
+Foo opens a widget that does x. This is fine.
+Another outcome: Foo adds a new keyframe, this is also fine.
+
+Example2: You implement a new widget, you bind the action to ActionsCommands::foo(), You trigger some behaviour via a button or other UI related command, now foo() calls ActionCommands::bah().
+
+This is wrong since bah() is not directly triggered by a command. bah() should instead be implement somewhere else where appropriate. 
+
 ## Editor
 The class that keeps the bridge between the UI/Widget related code and the core engine, as well as where all managers are handled.
 
@@ -80,4 +91,3 @@ This class is only interesting if you wish to make changes to the top row, ie. t
 
 Assuming you wanted to improve the cell UI/UX experience, then TimelineCells is much more interesting, since this is where all of that (see below) is drawn
 ![image](https://user-images.githubusercontent.com/1045397/51429139-e7c24f80-1c0b-11e9-9b18-39495ef2afea.png)
-
