@@ -18,7 +18,7 @@ Only bug fixes and testing should be done prior to a release. However, should it
 
 #### Deployment
 - [ ] Build and upload 32-bit Linux AppImage
-- [ ] Add downloads to the [BitBucket mirror](https://bitbucket.org/chchwy/pencil2d)
+- [ ] Add downloads to the [Bitbucket mirror](https://bitbucket.org/chchwy/pencil2d)
 - [ ] Update download links:
   - [ ] [Pencil2d.org](https://www.pencil2d.org/download/)
   - [ ] [Github README](https://github.com/pencil2d/pencil)
