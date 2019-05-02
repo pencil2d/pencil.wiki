@@ -8,7 +8,6 @@ Only bug fixes and testing should be done prior to a release. However, should it
 #### Source code
 - [ ] Bump version number (common.pri & info.plist)
 - [ ] Prepare release notes for CHANGELOG
-- [ ] Disable debug information
 - [ ] Make sure all unit tests are working and are OK
 - [ ] Test all features known to work and make sure they behave the same
 - [ ] Update contributor list
