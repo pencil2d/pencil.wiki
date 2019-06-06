@@ -34,5 +34,5 @@ Make announcement with release notes (or a link to the release notes) on the fol
 - [ ] [Pencil2d.org News](https://www.pencil2d.org/news.html)
 - [ ] [Facebook](https://www.facebook.com/groups/709024775972087/)
 - [ ] [Discord](https://discord.gg/8FxdV2g)
-- [ ] [Tumblr](https://www.tumblr.com/tagged/pencil2d)
+- [ ] [Tumblr](https://pencil2d-software.tumblr.com/)
 - [ ] [Youtube?](https://www.youtube.com/channel/UCexMjl4rq8OyzAc7C03uKCQ)
