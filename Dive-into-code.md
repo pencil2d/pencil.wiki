@@ -22,7 +22,7 @@ Let's start with the `app/main.cpp`, the entry point of Pencil2D (and most of th
 
 **MainWindow2**, as the name said, is the window you will see when launching Pencil2D. Go to MainWindow2's constructor in `mainwindow2.cpp`, you will find the initialization process of Pencil2D there. In the constructor, it creates an `Object` (it's an animation project actually), `Editor` (the central part of the animation engine), `ScribbleArea` (where you draw things) and all subpanels including tools, colour wheel, timeline and so on.
 
-MainWindow itself doesn't do much work, but it is important to know that it connects all the subpanels, menus and components together.
+MainWindow acts as a bridge between the GUI widgets and the core engine.
 
 ### Menus
 
@@ -75,6 +75,13 @@ As of writing this the editor holds a property for
 + Viewmanager
 + PreferenceManager
 + SoundManager
+
+## Manager classes
+All manager classes are required to derive from BaseManager, a class which contains two core members and some virtual methods.
++ Editor
++ Object
+
+The manager classes are to be independent of each other and should be treated as such. Their objective is to decouple logic from Editor and make it easier to organise and write tests.
 
 ## ScribbleArea
 The ScribbleArea is currently a collection point where preparations are made before content is being applied to the canvas. All widgets that interacts with the canvas in one with or another, goes through this class.
