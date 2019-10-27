@@ -12,47 +12,50 @@ You can see these 3 subprojects in QtCreator when you open the Pencil2D project 
 
 # Where to start with?
 
-At the time of writing, there are nearly 200 source files in the Pencil2D repository. But you really only need to focus on a few of them, the most important classes which formed the backbone of Pencil2D. They are `MainWindow2`, `Editor`, `Object` and `ScribbleArea`. Once you get the idea of how these classes work, you will be able to pick up Pencil2D code base very quickly.
+At the time of writing, there are nearly 200 source files in the Pencil2D repository. But you only need to focus on a few of them to start with, the most important classes which form the backbone of Pencil2D. They are `MainWindow2`, `Editor`, `Object` and `ScribbleArea`. Once you get the idea of how these classes work, you will be able to pick up Pencil2D codebase very quickly.
 
 ## The entry point
 
-Let's start with the `app/main.cpp`, the entry point of Pencil2D (and most of the other C++ programs as well). Ignore most of the command-line handling code at the moment and find the line `MainWindow2 mainWindow;` (it's at line 220 at the time of writing). The whole application starts here.
+Let's start with `app/main.cpp`, the entry point of Pencil2D (and most of C++ programs as well). Skip the command-line handling code at the moment and go to the line `MainWindow2 mainWindow;` (it's at line 220 at the time of writing). The Pencil2D application starts here.
 
 ## MainWindow
 
-**MainWindow2**, as the name said, is the window you will see when launching Pencil2D. Go to MainWindow2's constructor in `mainwindow2.cpp`, you will find the initialization process of Pencil2D there. In the constructor, it creates an `Object` (it's an animation project actually), `Editor` (the central part of the animation engine), `ScribbleArea` (where you draw things) and all subpanels including tools, colour wheel, timeline and so on.
+**MainWindow2**, as the name said, is the main window you will see when launching Pencil2D. Have a look at the constructor in `mainwindow2.cpp`, you will find the initialization process of Pencil2D. In the constructor, it creates an `Object` (An animation project which holds layers & frames), `Editor` (the central part of the animation engine), `ScribbleArea` (where you draw things) and all subpanels including tools, colour wheel, timeline etc.
 
 MainWindow acts as a bridge between the GUI widgets and the core engine.
 
 ### Menus
 
-Usually, it's good to start understanding the code with a menu action, for example: Open a Project.
+It's good to pick a menu action, for example: **Open a Project** to start your journey in Pencil2D codebase.
 
-Firstly, go to `MainWindow2::createMenus()`, where all the menu actions are connected. And find the following line.
+Firstly, go to `MainWindow2::createMenus()`, where all the menu actions are connected. 
+
+Let's take the following line as an exmaple:
 ```cpp
 connect(ui->actionOpen, &QAction::triggered, this, &MainWindow2::openDocument);
 ```
-This line of code tells you one thing: when a user hits **Open** from the File menu, it will call  `MainWindow2::openDocument()`. 
+it tells you one thing: when a user hits **Open** from the File menu, it calls `MainWindow2::openDocument()`.
 
 Reference: [Qt signal & slot](http://doc.qt.io/qt-5/signalsandslots.html)
 
-So you will be able to find out what actually happens when opening a file by checking the function `MainWindow2::openDocument()`. (Tip: jump to the function by Ctrl + clicking the function name in QtCreator)
+And then you are able to figure out what actually happens when opening a file by seeing the function `MainWindow2::openDocument()`. (Tip: jump to the function by Ctrl + clicking the function name in QtCreator)
 
-Similarly, you can check all other menu actions.
+Similarly, you can do this with all other menu actions. It will give you a good start point to learn the codebase.
 
 ### Subpanels
 
-MainWindow holds all the subpanels as well. `MainWindow2::createDockWidgets()` is the place of creating and initialising subpanels. All the subpanels should have a straight forward C++ class name like `Timeline` or `ToolBox`. Simply go to the corresponding cpp file for further details.
+MainWindow holds all the subpanels (which are called **Widgets** in Qt's way). `MainWindow2::createDockWidgets()` creats and initialises subpanels. All subpanels have straight forward C++ class names like `Timeline` or `ToolBox`. Simply go to the corresponding cpp file for further details.
 
 ![Imgur](https://i.imgur.com/ck4aIpA.png)
 
 ## Object
 
-**Object** is where your animation assets are stored in. Go to `object.h`, you will find that the `Object` structure holds a list of Layers (`QList<Layer*> mLayers;`). And a layer holds multiple KeyFrames. Opening a project is the process of converting a pclx file into a `Object` structure. Similarly, saving a project is a process of converting the Object structure back into a pclx file.
+**Object** keeps your animation assets. Go to `object.h`, you can see that a `Object` object holds a list of Layers (`QList<Layer*> mLayers;`). And a layer holds keyframes. Opening a project is the process of converting a pclx file into a `Object` structure. Similarly, saving a project is a process of converting the Object structure back into a pclx file.
 
-Currently, there are 4 types of Layer: Bitmap, Vector, Sound and Camera layer. Also 4 types of KeyFrames: BitmapImage, VectorImage, Soundclip and Camera. When a user adds a new bitmap key, it literally creates a BitmapImage, and then insert it into a Bitmap Layer.
+Currently, there are 4 types of Layer: Bitmap, Vector, Sound and Camera layer. And 4 types of KeyFrames: BitmapImage, VectorImage, Soundclip and Camera. When a user adds a new bitmap key, it literally creates a BitmapImage, and then insert it into a Bitmap Layer.
 
 ## ActionCommands
+
 Every method in action commands is bound to an action in the menu/top bar. Use this method to trigger a behaviour or widget. As long the behaviour is directly bound to the action, it should be implemented here.   
 
 **Example1**: You implement a new widget and bind the action to ActionCommands::foo()
@@ -65,6 +68,7 @@ Another outcome: Foo adds a new keyframe, this is also fine.
 This is wrong since bah() is not directly triggered by a command. bah() should instead be implement somewhere else where appropriate. 
 
 ## Editor
+
 The class that keeps the bridge between the UI/Widget related code and the core engine, as well as where all managers are handled.
 
 As of writing this the editor holds a property for
@@ -77,6 +81,7 @@ As of writing this the editor holds a property for
 + SoundManager
 
 ## Manager classes
+
 All manager classes are required to derive from BaseManager, a class which contains two core members and some virtual methods.
 + Editor
 + Object
