@@ -23,18 +23,18 @@ If you are an *experienced Qt developer*, compiling Pencil2D would be extremely 
 
 ### Official Qt Installer (Recommended)
 
-- Download the **Qt Online Installer for OS X** from [Qt Downloads](https://www.qt.io/download-open-source/)
+- Download the **Qt Online Installer for OS X** from [Qt Downloads](https://www.qt.io/download-qt-installer)
 - Opening the file will mount the disk image, and will result in a Finder window appearing with a single file.
-- The file is the Qt installer application, so go ahead and open it. Click continue. You can skip the the step of creating Qt account. It's not necessary.
+- The file is the Qt installer application, so go ahead and open it. Click continue. You can skip the step of creating a Qt account. It's not necessary.
 - Next, specify a location for Qt, put it somewhere you can find it in case you ever need to navigate to the Qt files manually.
 - Then choose the Qt version and components you wish to install.
   - If you have no idea what to do, select `Qt 5.9.x -> macOS`.
-  - Also make sure Qt Creator under the Tools section is being installed (at the time of writing there is no option to uncheck this, but it's worth double checking!).
+  - Also make sure Qt Creator under the Tools section is being installed (at the time of writing it's impossible to uncheck this, but it's worth double checking!).
 - Agree to the license and begin the installation. It will take a long time to download all of the files, so be patient. When the installation is complete, press `Done` and it will launch Qt Creator for you.
 
-### Command-line method
+### Install via Homebrew
 
-If you have `Homebrew` installed, you can install Qt 5 framework via Homebrew as well. To install Qt 5, run this command:
+If you have `Homebrew` installed, you can install Qt 5 framework via Homebrew as well. Run this command:
 
     brew install qt5
 
@@ -45,8 +45,8 @@ And also run the following commands to install Qt Creator:
 
 ## 3. Get Source Code
 
-- You can simply download the source code archive [here](https://github.com/pencil2d/pencil/archive/master.zip).
-- Or get the source via [Git](https://github.com/pencil2d/pencil.git) if you plan to contribute to the Pencil2D project.
+- Simply download the [source code archive](https://github.com/pencil2d/pencil/archive/master.zip).
+- Or using [Git](https://github.com/pencil2d/pencil.git) if you plan to contribute to the Pencil2D project.
 
 ## 4. Building the application
 
@@ -64,7 +64,7 @@ If there is an error, the issues tab will open up at the bottom and display erro
 
 ### With QMake/GNU Make
 
-If you do not have or do not want to use Qt Creator for some reason then you can follow this two step process. First you have to use QMake to let Qt do its preprocessing and generate the Makefiles. Make sure that the qmake executable that came with Qt is in your PATH. Then cd to the root git directory for Pencil2d and run:
+If you do not have or do not want to use Qt Creator for some reason then you can follow this two-step process. First you have to use QMake to let Qt do its preprocessing and generate the Makefiles. Make sure that the qmake executable that came with Qt is in your PATH. Then cd to the root git directory for Pencil2d and run:
 
     qmake pencil2d.pro -spec macx-clang CONFIG+=debug CONFIG+=x86_64 CONFIG+=qml_debug && /usr/bin/make qmake_all
 
