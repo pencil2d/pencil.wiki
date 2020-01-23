@@ -16,7 +16,7 @@ Pencil2D relies on the Qt application framework so you must install it before yo
 
 #### Graphical method
 
-- Go to the [Qt Downloads](https://www.qt.io/download-open-source/) and download the *Qt Online Installer for Linux*.
+- Go to the [Qt Downloads](https://www.qt.io/download-qt-installer) and download the *Qt Online Installer for Linux*.
 - Executing this file will start the Qt installer application. If you can't open it right away, you may have to right click on it and go to *Properties*, then in the *Permissions* tab select *Allow executing file as program* and then try opening it again.
 - Click Next. You can skip the step of creating Qt account if you don't want to. It's not necessary.
 - Next, specify a location for Qt, put it somewhere you can find it in case you ever need to navigate to the Qt files manually.
@@ -71,15 +71,20 @@ On most Arch systems, these are installed early on, but if your system does not 
 
       sudo pacman -S --needed make clang
 
+# Get the source code
+
+- Simply download a [source code archive](https://github.com/pencil2d/pencil/archive/master.zip).
+- Or using [Git](https://github.com/pencil2d/pencil.git) if you plan to contribute to the Pencil2D project.
+
 # Building the application
 
-Now it's time to build the application. If you do not already have the Pencil2D source, please go over {Downloading Pencil2D Source} (coming soon) before continuing.
+Now it's time to build the application.
 
 ## With Qt Creator (recommended)
 
-- Open up the Qt Creator application, and from the menu bar select **File** and then **Open File or Project**. Navigate to Pencil2D's root git folder and open the *pencil2d.pro* file.
-- Next you'll be asked to configure your kits for the project. Kits determine compilers, target environment, and various build settings among other things. The Desktop option should be the only one checked. Click Configure Project to complete the kit selection.
-- Now all you have to do to build is click the plain **green arrow** in the bottom left corner of the window or press `Ctrl+r` keys. A small progress bar will show up on the bottom right and console output will appear in the bottom section.
+- Launch Qt Creator, and from the menu bar select **File** and then **Open File or Project**. Navigate to Pencil2D's root folder and open the *pencil2d.pro* file.
+- Next, you'll be asked to configure your kits for the project. Kits determine compilers, target environment, and various build settings among other things. The Desktop option should be the only one checked. Click Configure Project to complete the kit selection.
+- Now all you have to do is clicking the **green arrow** in the bottom left corner to build application (pressing `Ctrl+R` works, too). A small progress bar will show up on the bottom right and console output will appear in the bottom section.
 - If everything goes well then the version of Pencil2D that you build will open up automatically and you're done!
 
 If there is an error, the issues tab will open up at the bottom and display the error messages. Try searching it on the [Pencil2D Issue tracker](https://github.com/pencil2d/pencil/issues) or create an issue If you can't find anything. Be sure to include as much detail as you can in your report!
