@@ -11,6 +11,7 @@ Only bug fixes and testing should be done prior to a release. However, should it
 - [ ] Make sure all unit tests are working and are OK
 - [ ] Test all features known to work and make sure they behave the same
 - [ ] Update contributor list
+- [ ] Update meta info [Meta info](https://github.com/pencil2d/pencil/blob/master/app/data/org.pencil2d.Pencil2D.metainfo.xml)
 - [ ] Make sure 0 issues in milestone
 - [ ] Add release tag to the correct commit
 - [ ] Push to release branch
