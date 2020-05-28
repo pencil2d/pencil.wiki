@@ -32,6 +32,7 @@ Only bug fixes and testing should be done prior to a release. However, should it
   - [ ] [Flatpak](https://github.com/flathub/org.pencil2d.Pencil2D) (Linux) @eszlari
   - [ ] RPM (Fedora) @blackfile
   - [ ] FreeBSD @yurivict
+  - [ ] [KCP](https://github.com/KaOS-Community-Packages/pencil2d) (KaOS) @scribblemaniac
 
 #### Social media
 Make announcement with release notes (or a link to the release notes) on the following platforms:
