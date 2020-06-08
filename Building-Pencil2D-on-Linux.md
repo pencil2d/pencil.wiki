@@ -18,24 +18,24 @@ Pencil2D relies on the Qt application framework so you must install it before yo
 
 - Go to the [Qt Downloads](https://www.qt.io/download-qt-installer) and download the *Qt Online Installer for Linux*.
 - Executing this file will start the Qt installer application. If you can't open it right away, you may have to right click on it and go to *Properties*, then in the *Permissions* tab select *Allow executing file as program* and then try opening it again.
-- Click Next. You can skip the step of creating Qt account if you don't want to. It's not necessary.
+- Click Next. You have to create a free Qt account if you don't have one. Don't worry, it won't cost you a penny.
 - Next, specify a location for Qt, put it somewhere you can find it in case you ever need to navigate to the Qt files manually.
 - Next, you can select the components you wish to install. At the very least you should have Desktop GCC selected under the latest Qt version. Also make sure Qt Creator under the Tools section is being installed (at the time of writing there is no option to uncheck this, but it's worth double checking!)
 - Agree to the license and begin the installation. It will take a long time to download all of the files, so be patient. When the installation is complete, press Done and it will launch Qt Creator for you.
 
 #### Command-line method
 
-Pencil2D must be built with the Qt 5 framework. To install Qt 5, run this command:
+If you prefer to install Qt 5 via `apt-get`, run this command:
 
     sudo apt install qt5-default qt5-qmake libqt5xmlpatterns5-dev libqt5svg5-dev qtmultimedia5-dev
 
-If you want to install Qt Creator (recommended), then also run the following command:
+For a more pleasant development experience, you might want to install Qt Creator as well (recommended). To do so, run the following command:
 
     sudo apt install qtcreator
 
 ### Arch Linux
 
-Pencil uses version 5 of the Qt framework. To install all required components of Qt, run this command:
+To install all required components of Qt, run this command:
 
     sudo pacman -S --needed qt5-multimedia qt5-svg qt5-xmlpatterns
 
@@ -73,8 +73,8 @@ On most Arch systems, these are installed early on, but if your system does not 
 
 # Get the source code
 
-- Simply download a [source code archive](https://github.com/pencil2d/pencil/archive/master.zip).
-- Or using [Git](https://github.com/pencil2d/pencil.git) if you plan to contribute to the Pencil2D project.
+- Simply download a [source code archive](https://github.com/pencil2d/pencil/archive/master.zip), or
+- Clone the [Git Repo](https://github.com/pencil2d/pencil.git) if you plan to contribute to the Pencil2D project.
 
 # Building the application
 
