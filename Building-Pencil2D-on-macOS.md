@@ -25,16 +25,17 @@ If you are an *experienced Qt developer*, compiling Pencil2D would be extremely 
 
 - Download the **Qt Online Installer for OS X** from [Qt Downloads](https://www.qt.io/download-qt-installer)
 - Opening the file will mount the disk image, and will result in a Finder window appearing with a single file.
-- The file is the Qt installer application, so go ahead and open it. Click continue. You can skip the step of creating a Qt account. It's not necessary.
+- The file is the Qt installer application, go ahead and open it. Click continue.
+- You have to create a free Qt account if you don't have one. Don't worry, it won't cost you a penny.
 - Next, specify a location for Qt, put it somewhere you can find it in case you ever need to navigate to the Qt files manually.
 - Then choose the Qt version and components you wish to install.
-  - If you have no idea what to do, select `Qt 5.9.x -> macOS`.
+  - If you have no idea what to do, select `Qt 5.12.x -> macOS`.
   - Also make sure Qt Creator under the Tools section is being installed (at the time of writing it's impossible to uncheck this, but it's worth double checking!).
 - Agree to the license and begin the installation. It will take a long time to download all of the files, so be patient. When the installation is complete, press `Done` and it will launch Qt Creator for you.
 
 ### Install via Homebrew
 
-If you have `Homebrew` installed, you can install Qt 5 framework via Homebrew as well. Run this command:
+If you have `Homebrew`, you can install Qt 5 framework via Homebrew as well. Run this command:
 
     brew install qt5
 
@@ -45,8 +46,8 @@ And also run the following commands to install Qt Creator:
 
 ## 3. Get Source Code
 
-- Simply download the [source code archive](https://github.com/pencil2d/pencil/archive/master.zip).
-- Or using [Git](https://github.com/pencil2d/pencil.git) if you plan to contribute to the Pencil2D project.
+- Simply download the [source code archive](https://github.com/pencil2d/pencil/archive/master.zip), or
+- Clone the [Git Repo](https://github.com/pencil2d/pencil.git) if you plan to contribute to the Pencil2D project.
 
 ## 4. Building the application
 
