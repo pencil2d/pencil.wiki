@@ -19,7 +19,8 @@ Pencil2D is built upon Qt, you have to install it before you can compile the pro
 ### Official Qt Installer (Recommended)
 
 - Download the **Qt Online Installer** from [Qt Downloads](https://www.qt.io/download-qt-installer)
-- Open up the installer, you can skip the step of creating a Qt account, it's not necessary.
+- Open up the installer, click next.
+- You have to create a free Qt account if you don't have one. Don't worry, it won't cost you a penny.
 - In the next step, choose the Qt version that matches your C++ compiler.
   - For example, select `msvc2017 64bit` if you have Visual C++ 2017 installed.
   - If you have no idea what to do, selecting the latest `Qt 5.12.x -> MinGW 7.x` and `Tools -> MinGW 7.x`.
