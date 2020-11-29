@@ -30,7 +30,7 @@ Only bug fixes and testing should be done prior to a release. However, should it
   - [ ] [Homebrew Cask](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/pencil2d.rb) (macOS) @scribblemaniac
   - [ ] Apt (Debian/Ubuntu) @mapreri
   - [ ] [Flatpak](https://github.com/flathub/org.pencil2d.Pencil2D) (Linux) @eszlari
-  - [ ] RPM (Fedora) @blackfile
+  - [ ] RPM (Fedora) @AndyMender
   - [ ] FreeBSD @yurivict
   - [ ] [KCP](https://github.com/KaOS-Community-Packages/pencil2d) (KaOS) @scribblemaniac
 
