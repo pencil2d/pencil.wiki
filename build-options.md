@@ -23,6 +23,6 @@ Please note that there is little benefit in using `CONFIG+=NIGHTLY` or `CONFIG+=
 ## Windows legacy build
 
 - Visual Studio 2013 community
-- Qt 5.6.3
+- Qt 5.6.3 (VS2013 32bit)
 - `qmake CONFIG+=release CONFIG+=PENCIL2D_RELEASE CONFIG+=WIN_LEGAC CONFIG+=NO_TESTSY`
 
