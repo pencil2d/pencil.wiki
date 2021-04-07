@@ -17,5 +17,13 @@ Please note that there is little benefit in using `CONFIG+=NIGHTLY` or `CONFIG+=
 ## Common Build Configurations
 
 - Development builds: `CONFIG+=debug`
-- Nightly builds: `CONFIG+=release CONFIG+=NIGHTLY CONFIG+=GIT`
-- Release builds: `CONFIG+=release DEFINES+=QT_NO_DEBUG_OUTPUT DEFINES+=PENCIL2D_RELEASE`
+- Nightly builds: `CONFIG+=release CONFIG+=PENCIL2D_NIGHTLY CONFIG+=GIT`
+- Release builds: `CONFIG+=release CONFIG+=PENCIL2D_RELEASE CONFIG+=GIT`
+- builds without tests: `CONFIG+=NO_TESTS`
+
+## Windows legacy build
+
+- Visual Studio 2013 community
+- Qt 5.6.3
+- `qmake CONFIG+=release CONFIG+=PENCIL2D_RELEASE CONFIG+=WIN_LEGAC CONFIG+=NO_TESTSY`
+
