@@ -27,7 +27,7 @@ Pencil2D relies on the Qt application framework so you must install it before yo
 
 If you prefer to install Qt 5 via `apt-get`, run this command:
 
-    sudo apt install qt5-default qt5-qmake libqt5xmlpatterns5-dev libqt5svg5-dev qtmultimedia5-dev
+    sudo apt install qt5-default qt5-qmake libqt5xmlpatterns5-dev libqt5svg5-dev qtmultimedia5-dev qttools5-dev-tools
 
 For a more pleasant development experience, you might want to install Qt Creator as well (recommended). To do so, run the following command:
 
