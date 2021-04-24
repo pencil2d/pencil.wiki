@@ -16,4 +16,4 @@ If you need the documentation deployed to your own doxygen repo, the following k
 The GitHub token used to update the generated docs in the pencil-docs repo:
 - DOCS_REPO_TOKEN
 
-In addition, the repository path must be updated in the workflow definition itself since it is hard-coded as of this writing.
+In addition, the repository path must be updated in the workflow definition itself since, as of this writing, it is hard-coded.
