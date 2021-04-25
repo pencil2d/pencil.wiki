@@ -42,7 +42,7 @@ Getting that private key is a bit more involved, unfortunately.
 
    ![Step 5](gdrive-step5.png)
 
-6. While we now have the key added to GitHub Actions, you still need to make sure it has access to the folders you want to use. So for each of the folders, select the folder in Google Drive and click on the Share button. Then enter the email address of the service account you just created, make sure it has edit permissions, and confirm:
+6. While we now have the key added to GitHub Actions, you still need to make sure it has access to the folders you want to use. So for each of the folders, select the folder in Google Drive and click on the Share button. (Alternatively, if the folders have a common parent folder, you can do it for that folder instead.) Then enter the email address of the service account you just created, make sure it has edit permissions, and confirm:
 
    ![Step 6](gdrive-step6.png)
 
