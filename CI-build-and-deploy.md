@@ -1,5 +1,5 @@
 ## Build and deploy to google drive
-Our current CI setup requires the following variables defined in your own Pencil2D repo, if you want to successfully be able to build and deploy:
+Our current CI setup requires the following [repository secrets](https://docs.github.com/en/actions/reference/encrypted-secrets#creating-encrypted-secrets-for-a-repository) defined in your own Pencil2D repo, if you want to successfully be able to build and deploy:
 
 The Google drive parent folder ID's for the nightly builds
 - LINUX_X86_64_PARENT - Linux folder
@@ -49,7 +49,7 @@ Getting that private key is a bit more involved, unfortunately.
 </details>
 
 ## Documentation
-If you need the documentation deployed to your own doxygen repo, the following key should be defined:
+If you need the documentation deployed to your own doxygen repo, the following repository secret should be defined:
 
 The GitHub token used to update the generated docs in the pencil-docs repo:
 - DOCS_REPO_TOKEN
