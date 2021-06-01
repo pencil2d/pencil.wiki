@@ -28,7 +28,7 @@ Only bug fixes and testing should be done prior to a release. However, should it
 - [ ] Update packages
   - [ ] [Arch Linux](https://www.archlinux.org/packages/community/x86_64/pencil2d/) @City-busz
   - [ ] [Homebrew Cask](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/pencil2d.rb) (macOS) @scribblemaniac
-  - [ ] Apt (Debian/Ubuntu) @mapreri
+  - [ ] Apt (Debian/Ubuntu) @fabiomt
   - [ ] [Flatpak](https://github.com/flathub/org.pencil2d.Pencil2D) (Linux) @eszlari
   - [ ] RPM (Fedora) @AndyMender
   - [ ] FreeBSD @yurivict
