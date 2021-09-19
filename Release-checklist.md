@@ -42,4 +42,4 @@ Make announcement with release notes (or a link to the release notes) on the fol
 - [ ] [Tumblr](https://pencil2d-software.tumblr.com/)
 - [ ] [Transifex](https://www.transifex.com/pencil2d/pencil2d/announcements/)
 - [ ] [Youtube?](https://www.youtube.com/channel/UCexMjl4rq8OyzAc7C03uKCQ)
-- [ ] IRC: Update status message at Freenode #pencil2d
+- [ ] IRC: Update status message at Libera Chat #pencil2d @J5lx
