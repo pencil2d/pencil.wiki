@@ -27,5 +27,5 @@ Building Pencil2D from the source code in a few steps.
 [4]: https://dev.pencil2d.org/
 [5]: https://www.pencil2d.org/doc/faq.html
 [6]: https://discord.gg/8FxdV2g "Discord Pencil2D"
-[7]: http://webchat.freenode.net/?channels=#pencil2d "IRC Pencil2D"
+[7]: https://web.libera.chat/#pencil2d "IRC Pencil2D"
 [8]: https://discuss.pencil2d.org/c/dev
