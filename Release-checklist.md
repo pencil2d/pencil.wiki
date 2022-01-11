@@ -17,6 +17,7 @@ Only bug fixes and testing should be done prior to a release. However, should it
 - [ ] Push to release branch
 
 #### Deployment
+- [ ] When renaming the AppImage, also update the plaintext metadata block at the beginning of the *.AppImage.zsync file accordingly
 - [ ] Build and upload manually compiled versions:
   - [ ] 32-bit Linux AppImage
   - [ ] Legacy macOS (10.7-10.11)
