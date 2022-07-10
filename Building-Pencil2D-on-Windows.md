@@ -1,6 +1,6 @@
 Instructions for building Pencil2D on a Windows PC.
 
-This guide is primarily targeted towards developers. If you just want to use the latest version, download it from our [nightly builds](https://tracker.iplocation.net/iigu/). This tutorial was made with Windows 10 in mind, however this will work with Windows 7 and up.
+This guide is primarily targeted towards developers. If you just want to use the latest version, download it from our [nightly builds](https://www.pencil2d.org/download/#nightlybuild). This tutorial was made with Windows 10 in mind, however this will work with Windows 7 and up.
 
 There are 3 steps in total:
 
@@ -18,7 +18,7 @@ Pencil2D is built upon Qt, you need to install it before you can compile the pro
 
 ### Official Qt Installer (Recommended)
 
-- Download the **Qt Online Installer** from [Qt Downloads](https://tracker.iplocation.net/iigw/)
+- Download the **Qt Online Installer** from [Qt Downloads](https://www.qt.io/download-qt-installer)
 - Open up the installer, click next.
 - You have to create a free Qt account if you don't have one. Don't worry, it won't cost you a penny.
 - In the next step, choose the Qt version that matches your C++ compiler.
