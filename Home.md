@@ -1,31 +1,19 @@
 # Pencil2D Developer Wiki
 
-Welcome! This wiki is for Pencil2D **developers**, if you're just looking for help *using* Pencil2D, please visit [Pencil2D User Forum][2] or [FAQ][5].
+Welcome! This wiki holds information related to the management of the Pencil2D project, such as meeting transcripts or our release checklist. You can find available pages through the toolbar on the right.
 
-You have to use C++ and Qt to work on Pencil2D. If you have any difficulties getting involved or finding answers to your questions, please bring those questions to the [discord chat room][6], we are willing to help you.
+If you are a user and looking for help on using Pencil2D, please check out [the documentation section on our website][1] instead.
 
-## Getting Started
+If you are a developer and looking for information on developing Pencil2D, please head over to [our developer documentation][2]. In particular, you might be interested in the following pages:
 
-Building Pencil2D from the source code in a few steps.
+* [How to compile Pencil2D on macOS][3]
+* [How to compile Pencil2D on Linux][4]
+* [How to compile Pencil2D on Windows][5]
+* [How to navigate the Pencil2D source code][6]
 
-* [How to compile Pencil2D on macOS](https://github.com/pencil2d/pencil/wiki/Building-Pencil2D-on-macOS)
-* [How to compile Pencil2D on Linux](https://github.com/pencil2d/pencil/wiki/Building-Pencil2D-on-Linux)
-* [How to compile Pencil2D on Windows](https://github.com/pencil2d/pencil/wiki/Building-Pencil2D-on-Windows)
-
-## Development
-
-* Developers' online chatting room: [IRC][7]/[Discord][6]
-* [Developer forum][8]
-* [Issue Tracker](https://github.com/pencil2d/pencil/issues/): All the bugs and to-do tasks.
-* [Roadmap](https://github.com/pencil2d/pencil/issues/540): a full list of all pending features.
-* [Class References][4]: generated automatically by Doxygen.
-
-
-[1]: http://www.pencil2d.org/wiki/user-manual/ "Pencil2D User Manual"
-[2]: https://discuss.pencil2d.org/ "Pencil2D User Forum"
-[3]: https://docs.google.com/document/d/1NmbAh1TQYDwoEgyrIy215fl_iCvBK651PIJno9KAijo "Google drive document of feature requests not on GitHub yet"
-[4]: https://dev.pencil2d.org/
-[5]: https://www.pencil2d.org/doc/faq.html
-[6]: https://discord.gg/8FxdV2g "Discord Pencil2D"
-[7]: https://web.libera.chat/#pencil2d "IRC Pencil2D"
-[8]: https://discuss.pencil2d.org/c/dev
+[1]: https://www.pencil2d.org/doc/
+[2]: https://dev.pencil2d.org/
+[3]: https://dev.pencil2d.org/build_macos.html
+[4]: https://dev.pencil2d.org/build_linux.html
+[5]: https://dev.pencil2d.org/build_windows.html
+[6]: https://dev.pencil2d.org/code_overview.html
