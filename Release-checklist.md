@@ -27,12 +27,12 @@ Only bug fixes and testing should be done prior to a release. However, should it
   - [ ] [Pencil2d.org](https://www.pencil2d.org/download/)
   - [ ] [Github README](https://github.com/pencil2d/pencil)
 - [ ] Update packages
-  - [ ] [Arch Linux](https://www.archlinux.org/packages/community/x86_64/pencil2d/) @City-busz
+  - [ ] [Arch Linux](https://gitlab.archlinux.org/archlinux/packaging/packages/pencil2d) @City-busz
   - [ ] [Homebrew Cask](https://github.com/Homebrew/homebrew-cask/blob/master/Casks/pencil2d.rb) (macOS) @scribblemaniac
-  - [ ] Apt (Debian/Ubuntu) @fabiomt
-  - [ ] [Flatpak](https://github.com/flathub/org.pencil2d.Pencil2D) (Linux) @eszlari
-  - [ ] RPM (Fedora) @AndyMender
-  - [ ] FreeBSD @yurivict
+  - [ ] [Apt (Debian/Ubuntu)](https://salsa.debian.org/debian/pencil2d) @fabiomt
+  - [ ] [Flatpak](https://github.com/flathub/org.pencil2d.Pencil2D) (Linux) @J5lx @eszlari
+  - [ ] [RPM (Fedora)](https://src.fedoraproject.org/rpms/Pencil2D) @musicinmybrain
+  - [ ] [FreeBSD](https://cgit.freebsd.org/ports/tree/graphics/pencil2d) @yurivict
   - [ ] [KCP](https://github.com/KaOS-Community-Packages/pencil2d) (KaOS) @scribblemaniac
 
 #### Social media
