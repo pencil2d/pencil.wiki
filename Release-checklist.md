@@ -11,7 +11,9 @@ Only bug fixes and testing should be done prior to a release. However, should it
 - [ ] Make sure all unit tests are working and are OK
 - [ ] Test all features known to work and make sure they behave the same
 - [ ] Update contributor list
-- [ ] Update meta info [Meta info](https://github.com/pencil2d/pencil/blob/master/app/data/org.pencil2d.Pencil2D.metainfo.xml)
+- [ ] Update [MetaInfo](https://github.com/pencil2d/pencil/blob/master/app/data/org.pencil2d.Pencil2D.metainfo.xml)
+  - [ ] Add entry for new release
+  - [ ] If the new release makes visible changes to the user interface, update [the screenshot](https://github.com/pencil2d/pencil2d.github.io/blob/master/images/pencil2d-linux.png) in accordance with the [Flathub quality guidelines](https://docs.flathub.org/docs/for-app-authors/metainfo-guidelines/quality-guidelines/#screenshots) @J5lx
 - [ ] Make sure 0 issues in milestone
 - [ ] Add release tag to the correct commit
 - [ ] Push to release branch
