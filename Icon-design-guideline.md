@@ -11,6 +11,7 @@ If you're interested in developing new icons for Pencil2D, here's the guide to d
 
 ### TLDR guidelines
 
+* The icon should be SVG
 * The icon should be based on a 22x22 pixels canvas.
 * The icon should have an outline
 * The icon should stick to the [Palette](#Palette) whenever possible. We don't want to introduce new colors unnecessarily. 
