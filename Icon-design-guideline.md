@@ -4,7 +4,7 @@ As of Pencil2D v. 0.6.7, we've reworked all the icons of the interface, making i
 | --- | --- |
 | <img width="1343" alt="image" src="https://github.com/pencil2d/pencil/assets/1045397/5c07dd91-e6ac-45d3-a09e-ca518a28d823"> | <img width="1343" alt="image" src="https://github.com/pencil2d/pencil/assets/1045397/83ec29f9-0b47-46ea-aeee-c37295c14327"> |
 
-Whereas many programs nowadays choose to go with monochrome pictograms, I personally still believe that color can serve a meaningful purpose and provide more identity to user interfaces without tipping over to the Windows 7 and Mac OS X eras of overly skeuomorphic icons. 
+Whereas many programs nowadays choose to go with monochrome pictograms, we still believe that color can serve a meaningful purpose and provide more identity to user interfaces without tipping over to the Windows 7 and Mac OS X eras of overly skeuomorphic icons. 
 To that end, we decided on a cartoonist art style where the colors are somewhat more vibrant, contain a limited number of shades and highlights, and are outlined.
 
 If you're interested in developing new icons for Pencil2D, here's the guide to do so.
@@ -48,10 +48,10 @@ Using a smaller and simpler icon as an overlay to convey meaning to the same bas
 | --- | --- |
 | <img width="299" alt="image" src="https://github.com/pencil2d/pencil/assets/1045397/6f05dce5-e19d-4a9a-a3f8-b83c2cada0be"> | <img width="306" alt="image" src="https://github.com/pencil2d/pencil/assets/1045397/f7cc4f1c-c2b3-45ee-9996-4f44d69beddf"> |
 
-Overlays should be categorized by color and action. In the above screenshot, green means adding a keyframe, red means deleting a keyframe, and yellow means duplicating a keyframe. The meaning of the overlay depends on its context.
+Overlays should be categorized by color and action. In the above screenshot, green means adding a keyframe, red means deleting a keyframe, and yellow means duplicating a keyframe. What the overlay convey depends on its context.
 
-In some cases, an overlay might blend in too much with the base icon; in those cases, consider applying a simple outline around the overlay.
-I ended up doing this with the color add and remove icon.
+There are times where you might find that the overlay blends in too much with the icon behind it; in those cases, consider applying a simple outline around the overlay.
+We ended up doing that for the color palette add and remove icon.
 
 <img width="48" alt="image" src="https://github.com/pencil2d/pencil/assets/1045397/87642168-fca5-4a07-bbe8-2a10511a2deb">
 
