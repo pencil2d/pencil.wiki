@@ -109,7 +109,7 @@ Once the icon has been exported, we have a decent baseline. In my case, this is 
 </svg>
 ```
 
-While we could stop here and call it a day, we might as well go all the way and apply some compression, so we can with a clean conscience, say we did our utmost to make sure that the SVG renders as fast as possible.
+While we could stop here and call it a day, we might as well go all the way and apply some compression, so we can with a clean conscience, say we did our utmost to make sure that the SVG icon will be rendered with as little overhead as possible.
 
 Fortunately, there are plenty of tools on the internet to help us compress our icons.
 My usual approach is to first use [Vecta Nano](https://vecta.io/nano) and then [SVGOMG](https://jakearchibald.github.io/svgomg/), although the combination does not always result in a smaller size.
