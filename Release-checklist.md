@@ -43,6 +43,7 @@ Make announcement with release notes (or a link to the release notes) on the fol
 - [ ] [Facebook](https://www.facebook.com/groups/709024775972087/)
 - [ ] [Discord](https://discord.gg/8FxdV2g)
 - [ ] [Tumblr](https://pencil2d-software.tumblr.com/)
+- [ ] [X](https://x.com/pencil2d)
 - [ ] [Transifex](https://www.transifex.com/pencil2d/pencil2d/announcements/)
 - [ ] [Youtube?](https://www.youtube.com/channel/UCexMjl4rq8OyzAc7C03uKCQ)
 - [ ] IRC: Update status message at Libera Chat #pencil2d @J5lx
