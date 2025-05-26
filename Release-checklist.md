@@ -36,6 +36,7 @@ Only bug fixes and testing should be done prior to a release. However, should it
   - [ ] [RPM (Fedora)](https://src.fedoraproject.org/rpms/Pencil2D) @musicinmybrain
   - [ ] [FreeBSD](https://cgit.freebsd.org/ports/tree/graphics/pencil2d) @yurivict
   - [ ] [KCP](https://github.com/KaOS-Community-Packages/pencil2d) (KaOS) @scribblemaniac
+  - [ ] [NixOS](https://github.com/NixOS/nixpkgs/tree/master/pkgs/by-name/pe/pencil2d) @agvantibo-again
 
 #### Social media
 Make announcement with release notes (or a link to the release notes) on the following platforms:
