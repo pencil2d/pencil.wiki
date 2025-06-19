@@ -22,8 +22,6 @@ Only bug fixes and testing should be done prior to a release. However, should it
 - [ ] When renaming the AppImage, also update the plaintext metadata block at the beginning of the *.AppImage.zsync file accordingly
 - [ ] Build and upload manually compiled versions:
   - [ ] 32-bit Linux AppImage
-  - [ ] Legacy macOS (10.7-10.11)
-  - [ ] Legacy Windows (Windows XP/Vista)
 - [ ] Add downloads to the [Bitbucket mirror](https://bitbucket.org/chchwy/pencil2d)
 - [ ] Update download links:
   - [ ] [Pencil2d.org](https://www.pencil2d.org/download/)
