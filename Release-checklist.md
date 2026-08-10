@@ -33,7 +33,6 @@ Only bug fixes and testing should be done prior to a release. However, should it
   - [ ] [Flatpak](https://github.com/flathub/org.pencil2d.Pencil2D) (Linux) @J5lx @eszlari
   - [ ] [RPM (Fedora)](https://src.fedoraproject.org/rpms/Pencil2D) @musicinmybrain
   - [ ] [FreeBSD](https://cgit.freebsd.org/ports/tree/graphics/pencil2d) @yurivict
-  - [ ] [KCP](https://github.com/KaOS-Community-Packages/pencil2d) (KaOS) @scribblemaniac
   - [ ] [NixOS](https://github.com/NixOS/nixpkgs/tree/master/pkgs/by-name/pe/pencil2d) @agvantibo-again
 
 #### Social media
